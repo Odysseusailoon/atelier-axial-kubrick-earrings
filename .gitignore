@@ -1,0 +1,8 @@
+.DS_Store
+film/audio/mix.wav
+film/render/
+film/*.log
+film/analysis/*.png
+film/analysis/*.jpg
+__pycache__/
+*.pyc

@@ -1,0 +1,15 @@
+{
+  "title": "ATELIER AXIAL",
+  "length_s": 47.0,
+  "target_lufs": -19.0,
+  "note": "Original Kubrick-school score synthesised entirely by kubrick-scifi-fable/scripts/score.py for Atelier Axial (30 couture earrings in five movements). Key of D, original seed 42, zero borrowed recordings or tunes.",
+  "cues": [
+    {"t": 0.0,  "dur": 1.0,  "type": "silence"},
+    {"t": 1.0,  "dur": 5.0,  "type": "pedal",   "root": "D2", "gain_db": -2, "rise_db": 20, "seed": 42},
+    {"t": 6.0,  "dur": 22.5, "type": "waltz",   "bars_per_min": 64, "key": "D", "gain_db": 0, "seed": 42},
+    {"t": 28.5, "dur": 2.0,  "type": "silence"},
+    {"t": 30.5, "dur": 9.0,  "type": "cluster", "root": "F#4", "width": 9, "voices": 22, "grow_db": 13, "solo_s": 1.8, "gain_db": 3, "seed": 43},
+    {"t": 39.5, "dur": 6.0,  "type": "adagio",  "key": "D", "beat_s": 1.5, "gain_db": -3, "fade_out": 1.2, "seed": 44},
+    {"t": 45.5, "dur": 1.5,  "type": "silence"}
+  ]
+}

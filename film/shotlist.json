@@ -1,0 +1,51 @@
+{
+  "title": "ATELIER AXIAL",
+  "fps": 24,
+  "width": 1280,
+  "height": 582,
+  "aspect": 2.20,
+  "accent": "Rationed polychrome gemstones & tinted organza against obsidian and cool-grey architectural grounds; full spectral release in Movement V.",
+  "shots": [
+    {"id": "s00", "kind": "black",   "dur_s": 1.00, "note": "Opening vacuum silence"},
+    {"id": "s01", "earring": "I-01", "dur_s": 3.00, "zoom0": 1.00, "zoom1": 1.14, "note": "Hook: Solar Eclipse I-01 Corona Pleat"},
+    {"id": "s02", "kind": "title",   "dur_s": 2.00, "lines": ["ATELIER AXIAL", "FIVE MOVEMENTS · XXX EARRINGS"], "note": "Opening Kubrick title card"},
+
+    {"id": "s03", "earring": "I-02", "dur_s": 1.25, "zoom0": 1.00, "zoom1": 1.08},
+    {"id": "s04", "earring": "I-03", "dur_s": 1.10, "zoom0": 1.00, "zoom1": 1.08},
+    {"id": "s05", "earring": "I-04", "dur_s": 1.00, "zoom0": 1.00, "zoom1": 1.08},
+    {"id": "s06", "earring": "I-05", "dur_s": 0.90, "zoom0": 1.00, "zoom1": 1.07},
+    {"id": "s07", "earring": "I-06", "dur_s": 0.85, "zoom0": 1.00, "zoom1": 1.07},
+
+    {"id": "s08", "earring": "II-01", "dur_s": 1.40, "zoom0": 1.00, "zoom1": 1.10, "note": "Movement II rest entry"},
+    {"id": "s09", "earring": "II-02", "dur_s": 0.95, "zoom0": 1.00, "zoom1": 1.08},
+    {"id": "s10", "earring": "II-03", "dur_s": 0.85, "zoom0": 1.00, "zoom1": 1.07},
+    {"id": "s11", "earring": "II-04", "dur_s": 0.80, "zoom0": 1.00, "zoom1": 1.07},
+    {"id": "s12", "earring": "II-05", "dur_s": 0.75, "zoom0": 1.00, "zoom1": 1.06},
+    {"id": "s13", "earring": "II-06", "dur_s": 0.70, "zoom0": 1.00, "zoom1": 1.06},
+
+    {"id": "s14", "earring": "III-01", "dur_s": 1.35, "zoom0": 1.00, "zoom1": 1.10, "note": "Movement III rest entry"},
+    {"id": "s15", "earring": "III-02", "dur_s": 0.85, "zoom0": 1.00, "zoom1": 1.07},
+    {"id": "s16", "earring": "III-03", "dur_s": 0.80, "zoom0": 1.00, "zoom1": 1.07},
+    {"id": "s17", "earring": "III-04", "dur_s": 0.75, "zoom0": 1.00, "zoom1": 1.06},
+    {"id": "s18", "earring": "III-05", "dur_s": 0.70, "zoom0": 1.00, "zoom1": 1.06},
+    {"id": "s19", "earring": "III-06", "dur_s": 0.65, "zoom0": 1.00, "zoom1": 1.06},
+
+    {"id": "s20", "earring": "IV-01", "dur_s": 1.30, "zoom0": 1.00, "zoom1": 1.10, "note": "Movement IV rest entry"},
+    {"id": "s21", "earring": "IV-02", "dur_s": 0.70, "zoom0": 1.00, "zoom1": 1.06},
+    {"id": "s22", "earring": "IV-03", "dur_s": 0.65, "zoom0": 1.00, "zoom1": 1.06},
+    {"id": "s23", "earring": "IV-04", "dur_s": 0.70, "zoom0": 1.00, "zoom1": 1.06},
+
+    {"id": "s24", "earring": "IV-05", "dur_s": 0.55, "zoom0": 1.00, "zoom1": 1.05, "note": "Burst begins"},
+    {"id": "s25", "earring": "IV-06", "dur_s": 0.50, "zoom0": 1.00, "zoom1": 1.05},
+    {"id": "s26", "earring": "V-01",  "dur_s": 0.50, "zoom0": 1.00, "zoom1": 1.05},
+    {"id": "s27", "earring": "V-02",  "dur_s": 0.45, "zoom0": 1.00, "zoom1": 1.05},
+    {"id": "s28", "earring": "V-03",  "dur_s": 0.45, "zoom0": 1.00, "zoom1": 1.05},
+    {"id": "s29", "earring": "V-04",  "dur_s": 0.50, "zoom0": 1.00, "zoom1": 1.05},
+    {"id": "s30", "earring": "V-05",  "dur_s": 0.55, "zoom0": 1.00, "zoom1": 1.06},
+
+    {"id": "s31", "kind": "black",   "dur_s": 2.00, "note": "The Silence — 2.0s digital silence after fastest cuts"},
+    {"id": "s32", "earring": "V-06", "dur_s": 9.00, "zoom0": 1.00, "zoom1": 1.18, "note": "The One Long Hold (19.1% of film): Finale Monochord"},
+    {"id": "s33", "earring": "V-01", "dur_s": 2.50, "zoom0": 1.04, "zoom1": 1.12, "note": "Return rhyme: radial crescent transformed into spectral fan"},
+    {"id": "s34", "kind": "title",   "dur_s": 5.00, "lines": ["ATELIER AXIAL", "ORGANZA · SILK · METAL · POLYCHROME GEMS"], "fade_out_s": 1.2, "note": "Final Kubrick end card held >= 3s"}
+  ]
+}

@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ATELIER AXIAL · 轴线工坊 — 五乐章三十高定耳饰典藏</title>
+  <meta name="description" content="Directed in Stanley Kubrick's visual grammar: 30 haute-couture earrings across five thematic movements crafted from organza, silk, precious metal, and colored gemstones.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500&family=Montserrat:wght@200;300;400;500;600&family=Noto+Sans+SC:wght@200;300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Architectural Axial Center Hairline (subtle Kubrick axis guide) -->
+  <div class="axial-guide" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a href="#top" class="brand-mark">
+        <span class="brand-en">ATELIER AXIAL</span>
+        <span class="brand-divider">·</span>
+        <span class="brand-zh">轴线工坊</span>
+      </a>
+
+      <nav class="movement-nav" aria-label="Movements">
+        <a href="#cinema" data-i18n="nav_film">FILM</a>
+        <a href="#theme-1">I</a>
+        <a href="#theme-2">II</a>
+        <a href="#theme-3">III</a>
+        <a href="#theme-4">IV</a>
+        <a href="#theme-5">V</a>
+        <a href="#dossier" data-i18n="nav_grammar">GRAMMAR</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="piece-counter" id="pieceCounter">30 / 30</span>
+        <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch Language">EN / 中文</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Title & 2.20:1 Kubrick Cinema Stage -->
+  <section class="hero-section" id="cinema">
+    <div class="hero-header">
+      <p class="eyebrow" data-i18n="hero_eyebrow">KUBRICK VISUAL GRAMMAR · HAUTE JOAILLERIE ARCHIVE</p>
+      <h1 class="hero-title">ATELIER AXIAL</h1>
+      <p class="hero-subtitle" data-i18n="hero_subtitle">欧根纱 · 丝绸 · 金属 · 彩色宝石 — 五大乐章三十件高定耳饰典藏</p>
+    </div>
+
+    <div class="cinema-stage">
+      <div class="scope-frame" id="scopeFrame">
+        <video id="launchFilm" playsinline preload="metadata" poster="assets/earrings/V-06.jpg">
+          <source src="assets/film/atelier_axial_kubrick.mp4" type="video/mp4">
+        </video>
+        <div class="scope-overlay" id="scopeOverlay">
+          <button class="play-monolith" id="heroPlayBtn" type="button" aria-label="Play Launch Film">
+            <span class="play-triangle"></span>
+            <span class="play-label" data-i18n="play_film">PLAY 2.20:1 LAUNCH FILM · 00:47</span>
+          </button>
+        </div>
+        <div class="cinema-controls" id="cinemaControls">
+          <button class="ctrl-btn" id="btnPlayPause" type="button">PLAY</button>
+          <div class="progress-track" id="progressTrack" role="slider" aria-label="Film timeline" tabindex="0">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+          <span class="timecode" id="timecode">00:00 / 00:47</span>
+          <button class="ctrl-btn" id="btnMute" type="button">SOUND ON</button>
+          <button class="ctrl-btn" id="btnFullscreen" type="button">FULL</button>
+        </div>
+      </div>
+
+      <div class="telemetry-strip" id="telemetryStrip">
+        <div class="telemetry-item">
+          <span class="t-key" data-i18n="t_aspect">ASPECT RATIO</span>
+          <span class="t-val">2.199 : 1 · SYM 0.99</span>
+        </div>
+        <div class="telemetry-item">
+          <span class="t-key" data-i18n="t_pieces">COLLECTION</span>
+          <span class="t-val">5 MOVEMENTS · 30 PAIRS</span>
+        </div>
+        <div class="telemetry-item">
+          <span class="t-key" data-i18n="t_materials">MATERIALS</span>
+          <span class="t-val" data-i18n="t_materials_val">ORGANZA · SILK · METAL · GEMS</span>
+        </div>
+        <div class="telemetry-item">
+          <span class="t-key" data-i18n="t_score">ORIGINAL SCORE</span>
+          <span class="t-val" id="telemetryAudio">−19.0 LUFS · 12.9 LU · 2s SILENCE</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Filter & Index Control Bar -->
+  <section class="control-band" id="catalogue">
+    <div class="control-inner">
+      <div class="filter-group" id="themeFilterGroup" role="tablist" aria-label="Filter by movement">
+        <button class="filter-chip active" data-theme="all" type="button" data-i18n="filter_all">全部三十件 · ALL 30</button>
+        <button class="filter-chip" data-theme="theme-1" type="button">I · 日蚀真空</button>
+        <button class="filter-chip" data-theme="theme-2" type="button">II · 冷灰长廊</button>
+        <button class="filter-chip" data-theme="theme-3" type="button">III · 烛光沙龙</button>
+        <button class="filter-chip" data-theme="theme-4" type="button">IV · 植物迷宫</button>
+        <button class="filter-chip" data-theme="theme-5" type="button">V · 棱镜星门</button>
+      </div>
+
+      <div class="sub-controls">
+        <div class="gem-filter-wrap">
+          <label for="gemSelect" class="sr-only">Filter by Gemstone</label>
+          <select id="gemSelect" class="gem-select">
+            <option value="all">全部彩宝 · All Gemstones</option>
+          </select>
+        </div>
+        <div class="search-wrap">
+          <input type="search" id="searchInput" class="search-input" placeholder="搜索编号、宝石、材质 / Search ID, gem, organza..." autocomplete="off">
+        </div>
+        <div class="view-switch" role="group" aria-label="Layout Mode">
+          <button class="view-btn active" data-view="halls" type="button" data-i18n="view_halls">五乐章展厅</button>
+          <button class="view-btn" data-view="index" type="button" data-i18n="view_index">三十件总览</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Exhibition Container -->
+  <main class="exhibition-main" id="exhibitionRoot" aria-live="polite"></main>
+
+  <!-- Kubrick Grammar & Production Dossier -->
+  <section class="dossier-section" id="dossier">
+    <div class="dossier-inner">
+      <div class="dossier-header">
+        <p class="eyebrow">PRODUCTION DOSSIER · 导演语法与工艺档案</p>
+        <h2 class="dossier-title" data-i18n="dossier_title">KUBRICK SKILL METHODOLOGY</h2>
+      </div>
+
+      <div class="dossier-grid">
+        <article class="dossier-card">
+          <span class="card-num">01</span>
+          <h3 data-i18n="d1_title">AXIAL COMPOSITION · 中轴对称构图</h3>
+          <p data-i18n="d1_body">依据库布里克《01-Composition》规则：全系列三十对耳饰均以垂直中轴镜像居中陈列（偏移 ≤ 4%），屏弃三分法与倾斜镜头，通过大面积静谧负空间赋予每件高定耳饰纪念碑式的静物仪式感。</p>
+        </article>
+        <article class="dossier-card">
+          <span class="card-num">02</span>
+          <h3 data-i18n="d2_title">DUAL LIGHTING REGIME · 双重光影秩序</h3>
+          <p data-i18n="d2_body">遵循《04-Lighting》原则：真空乐章采用 65° 单一硬质侧光与纯黑曜背景零补光；冷灰长廊采用布景内生顶灯与深色台面压底；烛光沙龙以单一暖色侧光勾勒 18 世纪油画明暗；光束穿透欧根纱的半透明经纬，映亮丝绸光泽与宝石火彩。</p>
+        </article>
+        <article class="dossier-card">
+          <span class="card-num">03</span>
+          <h3 data-i18n="d3_title">RATIONED COLOUR SCRIPT · 色度配给剧本</h3>
+          <p data-i18n="d3_body">落实《05-Colour Design》色彩节制语法：背景严格维持在纯黑、冷灰、深胡桃与松林青灰等中性底色，让鸽血红宝、帕拉伊巴碧玺、哥伦比亚祖母绿、西瓜碧玺及澳洲黑欧泊成为每一帧唯一的“色度事件”，直至终章《棱镜星门》全面释放光谱。</p>
+        </article>
+        <article class="dossier-card">
+          <span class="card-num">04</span>
+          <h3 data-i18n="d4_title">SCORE &amp; LAUNCH CUT · 原创配乐与发布片</h3>
+          <p data-i18n="d4_body">顶部 47 秒 2.20:1 宽银幕发布短片由库布里克 skill 的 score.py（纯数值合成原创持续低音、D 大调圆舞曲、声部簇与柔板）与 Blender 5.3.1 剪辑管线直接生成，严格执行递增剪辑率、2 秒绝对静音与 9 秒终章长镜头停顿，并通过 analyze_film.py 指标校验。</p>
+        </article>
+      </div>
+
+      <div class="verification-bar" id="verificationBar">
+        <span>VERIFIED: 2.199:1 · 31 CUTS · 9.0s LONG HOLD</span>
+        <span>·</span>
+        <span>MEDIAN EDGE SYM 0.99 · CHROMA 0.056 · 0% CLIP</span>
+        <span>·</span>
+        <span>SCORE −19.0 LUFS · RANGE 12.9 LU · SILENCE 0:28.5–0:30.5</span>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p>ATELIER AXIAL · 轴线工坊 — XXX COUTURE EARRINGS IN FIVE MOVEMENTS</p>
+    <p class="footer-sub">ORGANZA · SILK · PRECIOUS METAL · POLYCHROME GEMSTONES</p>
+  </footer>
+
+  <!-- Full-Screen Museum Lightbox / Inspection Chamber -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+    <div class="lightbox-backdrop" id="lbBackdrop"></div>
+    <div class="lightbox-shell">
+      <div class="lb-topbar">
+        <div class="lb-crumb">
+          <span id="lbMovement">MOVEMENT I</span>
+          <span class="sep">/</span>
+          <span id="lbId">I-01</span>
+          <span class="sep">·</span>
+          <span id="lbPosition">01 / 30</span>
+        </div>
+        <div class="lb-actions">
+          <button class="lb-btn" id="lbZoomBtn" type="button">LOUPE 1.8×</button>
+          <button class="lb-btn" id="lbPrevBtn" type="button" aria-label="Previous Earring">← PREV</button>
+          <button class="lb-btn" id="lbNextBtn" type="button" aria-label="Next Earring">NEXT →</button>
+          <button class="lb-btn lb-close" id="lbCloseBtn" type="button" aria-label="Close">ESC ✕</button>
+        </div>
+      </div>
+
+      <div class="lb-body">
+        <div class="lb-stage" id="lbStage">
+          <img id="lbImage" src="" alt="" draggable="false">
+        </div>
+        <aside class="lb-specs">
+          <div class="lb-accent-bar" id="lbAccentBar"></div>
+          <p class="lb-theme-label" id="lbThemeName"></p>
+          <h2 class="lb-title" id="lbTitle"></h2>
+          <p class="lb-subtitle" id="lbTitleAlt"></p>
+
+          <dl class="spec-list">
+            <div class="spec-row">
+              <dt data-i18n="spec_organza">欧根纱 · ORGANZA</dt>
+              <dd id="specOrganza"></dd>
+            </div>
+            <div class="spec-row">
+              <dt data-i18n="spec_silk">丝绸 · SILK</dt>
+              <dd id="specSilk"></dd>
+            </div>
+            <div class="spec-row">
+              <dt data-i18n="spec_metal">金属 · METAL</dt>
+              <dd id="specMetal"></dd>
+            </div>
+            <div class="spec-row">
+              <dt data-i18n="spec_gems">彩色宝石 · COLORED GEMSTONES</dt>
+              <dd id="specGems"></dd>
+            </div>
+          </dl>
+
+          <div class="spec-metrics">
+            <div>
+              <span class="m-label" data-i18n="spec_silhouette">廓形 · SILHOUETTE</span>
+              <span class="m-val" id="specSilhouette"></span>
+            </div>
+            <div>
+              <span class="m-label" data-i18n="spec_dim">尺寸 · DIMENSIONS</span>
+              <span class="m-val" id="specDimensions"></span>
+            </div>
+            <div>
+              <span class="m-label" data-i18n="spec_weight">单对克重 · WEIGHT</span>
+              <span class="m-val" id="specWeight"></span>
+            </div>
+          </div>
+
+          <div class="lb-lighting-note">
+            <span class="m-label" data-i18n="spec_lighting">库布里克布光语法 · LIGHTING REGIME</span>
+            <p id="specLighting"></p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
